@@ -1,22 +1,25 @@
-### An Nguyen · lãng tử công nghệ 🌊
+### Hi, I'm An 👋 · a tech wanderer who vibe codes
 
-> Code theo cảm hứng, ship theo checklist.
+> Not an expert at anything. I just share the small tools we actually use, hoping they help someone.
 
-Vibe coder by night, hosting founder by day. I run **[BizMaC](https://bizmac.com)** in Vietnam (VPS, web hosting, business email) and let a crew of Claude agents handle most of the daily ops while I wander around with a laptop, sketch ideas and say "ok" to anything that touches money, customers or production.
+I run **[BizMaC](https://bizmac.com)**, a small hosting company in Vietnam (VPS, web hosting, business email). Most of our daily ops are handled by a crew of Claude agents, while I wander around with a laptop, try ideas and say "ok" to anything that touches money, customers or production.
 
 ```text
 $ whoami
-an · founder @ BizMaC · vibe coder · wanders with a laptop
+an · founder @ BizMaC · vibe coder · still learning
 
 $ cat now.txt
 teaching AI agents to remember things (in files, not in chat)
 ```
 
-#### Things I've shipped
+#### Small things I've shared
 
-| Repo | Vibe |
+| Repo | What it does |
 |---|---|
 | [memo-kit](https://github.com/thienanthX/memo-kit) | File-based memory for Claude Code agent teams: decisions kept with the approver's exact words, topic routing, old rules moved to an archive, a secret guard. |
+| [vn-ip-ranges](https://github.com/thienanthX/vn-ip-ranges) | Vietnam IPv4/IPv6 ranges rebuilt daily from APNIC, ready for nginx, ipset, nftables, Cloudflare, AWS WAF and Windows Firewall. |
+
+Issues, fixes and ideas are very welcome. I learn a lot from them.
 
 #### How I vibe code
 
@@ -30,4 +33,4 @@ VPS → **[thuevps.com](https://thuevps.com)** · Hosting, business email, web d
 
 ---
 
-<sub>Lãng tử công nghệ, vibe code mỗi ngày. Mình là An, sáng lập BizMaC. Repo ở đây là đồ nghề đội mình dùng thật, chia sẻ cho anh em cùng chơi.</sub>
+<sub>Xin chào từ Việt Nam 🇻🇳 · góp được gì thì góp.</sub>
